@@ -12,7 +12,7 @@ export { StatusPage } from './StatusPage';
 export { FeedbackPage } from './FeedbackPage';
 export { LicensesPage } from './LicensesPage';
 
-const REPO = 'https://github.com/Ctrl-Joy/huddle';
+const REPO = 'https://github.com/himanshuu804/huddle';
 
 const GitHubMark = () => (
   <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
